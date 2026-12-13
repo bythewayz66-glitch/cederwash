@@ -15,7 +15,7 @@ Each issue ships as a fully illustrated PDF followed by its shooting script
 
 | Issue | Title | Window | Pages |
 |-------|-------|--------|-------|
-| [#1](issue-01/) | *Pending — art not locked* | *Pending* | *Pending* |
+| [#1](issue-01/CEDERWASH_01_THE_TOWN_THAT_LEFT_IN_A_HURRY.pdf) | THE TOWN THAT LEFT IN A HURRY — [script](issue-01/CEDERWASH_01_Shooting_Script.md) | Day 1, 06:00 → 12:28 | 24 |
 
 > **Issue 01 pending.** Title, in-world window and page count are left blank until
 > the issue is drawn and its art is locked. The Day 1 source material covers
@@ -54,12 +54,15 @@ private EDTV repository. Only the observer transcripts feed the comics.
 
 ## Visual identity (locked)
 
-*Not yet locked.* This section is filled in once issue 01's art is finalised —
-palette, inking, texture and trade dress are fixed at that point and do not change
-for later issues.
+Locked at issue 01. Palette, inking, texture, lettering and trade dress are fixed here
+and do not change for later issues.
 
-- Palette: *pending*
-- Inking: *pending*
-- Texture: *pending*
-- Trade dress: *pending*
+- Palette: bone paper `#E8E1D2`, ink black `#0D0F10`, slate `#2B3339`/`#4F595E`,
+  concrete `#969EA2`, cedar `#4A5D45`, **rust `#B4472E` (the only warm accent)**,
+  ochre `#C48E42` (keys and lamplight only).
+- Inking: heavy dry-brush, dense cross-hatching, spotted blacks, no grey wash gradients.
+- Texture: newsprint grain, wet-paper bloom, distressed panel edges.
+- Lettering: observer captions in mono on slate; thought captions in italic serif on bone
+  with a dashed border; speech in condensed bold sans in hand-inked balloons.
+- Trade dress: CEDERWASH masthead, `No. 01` in rust, barcode 424342434243, JMoore.
 - Character cards are the source of truth; pages are drawn from the cards, never the reverse.
