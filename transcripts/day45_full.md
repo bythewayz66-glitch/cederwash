@@ -1,0 +1,27 @@
+# Cedar Wash — Day 45
+
+**Skyler** 06:11: Tempo's nose at the cracked door, cold knifing in at ankle height, blanket warm over my legs. First thought wood, second June with no tablet to take, third the word incident sitting in my mouth like a bad note. Hands steady tying my hair back. North taken, east and south gone, and the morning still wants feeding a dog and splitting rounds, which is either mercy or insult. Feed him, kettle, boots. I decide mercy. The day can argue later.
+
+**June** 06:15: No tablet to put in my palm, so my hands go to the cuff instead. Cold floor through my socks, yellow curtains still grey, Tempo sighing against the door and Eli moving careful next door. First reading higher than I want, second only a little kinder. I write both under zero. Not a catastrophe. Not nothing. A body noticing an absence on its own schedule. Eli knocks once and asks through the door if the numbers are bad. I tell him they are numbers, higher, and breakfast is still breakfast. Then I eat sitting down, salt light, because pretending food does not matter would be another kind of lying. Higher, love. Not an emergency. Toast, then we tell the table exactly that.
+
+**Eli** 06:35: Wake blue house, blanket warm, sun thin on curtains, row outside thinking beans. Key hook, inhaler front pocket pat pat, bed corners. June's bottle empty yesterday and Canada has north and scientists have our name, and breakfast still happens in order. Steps hold the day up like ladder hands. Twelve steps not running.
+
+**Rodrigo** 07:05: Beans on, coffee bitter enough to stand up by itself, radio giving back static like a wall. I carry June's plate down the lane instead of making her knee argue with the ramp. She opens the door already dressed, notebook under her arm, empty bottle nowhere in sight. Zero is a number she has decided not to perform. I respect that by talking about beans.
+
+**Eli** 08:10: June at table slower, fork slow, and she sits before anybody tells her, which scares me more than whining would. I bring her water without asking if she wants it, full can careful, and she says thank you plain. Rodrigo fills her plate. Dale writes nothing on wall until she says numbers. I eat seconds and watch her eat, because watching is a job if you do it gentle.
+
+**Skyler** 08:20: Breakfast, June eats first and writes a zero in the notebook where we can see the pen move, ordinary as grace, and nobody makes a speech. I slide the jam toward her same as yesterday and she takes it same as yesterday and the sameness is the whole point. Eli hums four notes under his breath. My hands tap the table edge so they don't reach for her wrist to count a pulse I have no business counting. Watching without managing. June taught me that by doing it to me first.
+
+**June** 11:20: Dale carries the notebook this time and does not make a ceremony of it. I sit on a stranger's kitchen chair while Rodrigo opens high cabinets and Skyler reads labels in her steady voice. Vitamins, antacid, a blood-pressure bottle with the wrong name and a dose that would be guessing dressed as help. Close is still not a dose. My head gives a dull push behind the eyes when I stand too fast, so I stand slower and say why. Nobody reaches for me like glass. Dale moves the chair six inches closer to the next cabinet. That is care I can accept without filing a protest.
+
+**Rodrigo** 12:20: "Table count, out loud. Food, wood, water, diesel. June's medicine is zero and we say zero, not 'we'll see.' Eli, seconds. Tempo, scraps. North is Canada's problem until it knocks."
+
+**Eli** 16:20: Skyler porch, fence where you ask. "Fourth note today? Or is three still the song?" She moves over. Finger one fret, buzz in teeth, wrong, wrong, clean. She plays line with space for four chairs. "Four you own, kid." I air-bass lane home and CueLiez tries to sing over it and I hum louder, choosing.
+
+**Rodrigo** 16:40: Dale walks the north road with me as far as sense allows and we look at the slide, still shut, rock settled like it owns the place. Canada could be on the other side of that or a thousand miles past it. My hands want a barricade, a trench, a job with edges. Dale says the slide is already doing that work. He is right, and being right does not make my shoulders drop.
+
+**Skyler** 19:26: Same time as the scramble last night and I catch myself looking at the dark television in the diner corner, body before brain, listening for a station the way I used to listen for a missed cue. Static doesn't come. Nothing comes. Dale catches me looking and doesn't say anything, just writes tomorrow's wood under my name on the wall. Being caught hoping and not being mocked for it. I file that next to hands visible at a gas station, Day 2. Some men keep their decency where you can see it.
+
+**Rodrigo** 20:30: Porch light on, bag in the bedroom, gear in the truck shut. The CueLiez smile keeps finding me when the house gets quiet. Catch what people hide. I told the table only what is true tonight, and the biggest true thing about me stayed in the truck. A beam can carry weight and still have a crack running through it.
+
+**Dale** 20:40: Shop dark except the work light, radio hiss in my ears from the dusk check still ringing after I shut it off. Nothing at dawn, nothing at dusk, just the county loop chewing the same words. June ate dinner. June walked home under her own power. I write both facts in the notebook before I let my head write anything bigger. Zero tablets is a count, not a verdict. I keep saying that to the cot.
