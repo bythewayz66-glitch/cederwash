@@ -23,5 +23,6 @@ private EDTV repo.
 - `transcripts/day3_scene1.md` — diesel first, and June arrives
 - `transcripts/day3_scene2.md` — rest of Day 3; Skyler plays
 - `transcripts/day4_full.md` — dark dawn, and Eli; all five in town
+- `transcripts/day5_full.md` — Skyler knocks; taper begins
 
 New scenes are added here as they run.
