@@ -18,5 +18,6 @@ private EDTV repo.
 - `transcripts/day1_scene4.md` — food, auto shop, bed; Day 1 ends
 - `transcripts/day2_scene1.md` — Skyler Moore arrives; first meeting
 - `transcripts/day2_scene2.md` — pump and north cut
+- `transcripts/day2_scene3.md` — work, liquor scraps, Rodrigo arrives
 
 New scenes are added here as they run.
