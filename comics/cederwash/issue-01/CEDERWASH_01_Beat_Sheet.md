@@ -353,7 +353,7 @@ Things Day 1 plants that Issue 01 may show but must not resolve:
   Arroyo below as a brown roaring flood.
 
 ### Objects and quantities (Day 1 values only)
-- Generator: **~29 fuel-hours** at 07:37 → **~28** at 08:49 → **~46** after the 40 litres at 11:02 → **~27** at Day 2 06:00.
+- Generator: **31 fuel-hours at start** (`SPEC.md`) → **~29** at 07:37 → **~28** at 08:49 → **~46** after the 40 litres at 11:02 → **~27** at Day 2 06:00.
 - Diesel in jerry cans at the gas station: **about 40 litres** — taken and poured on Day 1.
 - Fuel in the underground tanks: **about 1,200 litres**, unused in Day 1.
 - Diner food: **about 70 meals** at 06:33 → **~69** at 06:48 and 11:09.
@@ -362,7 +362,7 @@ Things Day 1 plants that Issue 01 may show but must not resolve:
 - Objects taken: heavy mechanic's toolbox, manual fuel pump, full mechanic's toolkit, battery radio (Day 2 — not Day 1).
 - Money left on the diner counter — twice asserted (06:33 "leaving money in mind"; 11:09 actually done).
 
-### Facts
+### Facts — from the transcripts
 - The town was evacuated ahead of a storm; the last official left the previous afternoon.
 - Water pressure is still up, which proves the generator carries more than lights.
 - The south bridge is destroyed; the north road is *assumed* blocked in Day 1 and confirmed
@@ -372,35 +372,187 @@ Things Day 1 plants that Issue 01 may show but must not resolve:
 - Frame integrity: Dale has no meta knowledge. The observer transcript is never a thing
   Dale perceives.
 
+### Facts — locked by `SPEC.md` (the world bible)
+
+These are the world's own rules. The transcripts touch several of them and leave them
+open; `SPEC.md` closes them. Where a fact below contradicts nothing in the transcripts it
+is simply added; where it *resolves* something the transcripts left hanging, the matching
+ambiguity has been removed from the list at the end of this sheet.
+
+**The gun cabinet** (`SPEC.md`)
+- It is in the **sheriff's substation**, and it is **locked**.
+- It holds **two rifles and a shotgun** — three firearms, two types. `SPEC.md` gives no
+  make, model, gauge or calibre for any of them. **Do not draw a maker's mark, a model
+  name, or a cartridge size.**
+- **The deputy took the cabinet key during the evacuation.** There is no key to find. The
+  only way in is to **break it — loudly, with a tool.**
+- **Ammunition is not in the cabinet.** It sits in a **separate locked box**.
+- **The cabinet's contents stay hidden from perception until it is opened.** Dale never
+  opens it in Day 1, so the comic may not show what is inside — not in a cutaway, not in a
+  silhouette, not in a reflection. The reader learns the contents only when a character
+  does.
+
+**The desk-drawer key** (`SPEC.md`)
+- The small key in the substation desk drawer is **the key to the ammunition box** — the
+  separate locked box, not the gun cabinet.
+- This is the fact the transcripts withhold. Scene 2 lists the key as visible and never
+  names it; `SPEC.md` names it. **The comic may show Dale seeing the key. It may not have
+  him understand what it opens** — he does not, in Day 1.
+
+**The arrival schedule** (`SPEC.md`, approved by Jesse Dec 12 2026 — staggered)
+
+| Who | When | Status at the end of Day 1 |
+|-----|------|----------------------------|
+| **Dale Mercer** | Day 1, 06:00 — wakes alone | **Present.** The only person in town. |
+| **Skyler Moore** | Day 2, morning | **Future.** Not in town, not placed. |
+| **Rodrigo Ibbirra** | Day 2, evening | **Future.** Not in town, not placed. |
+| **June Calloway** | Day 3, morning | **Future.** Not in town, not placed. |
+| **Eli Turner** | Day 4, morning — found/wakes | **Future.** Not in town, not placed. |
+
+- **Nobody wakes until Jesse calls the wake.** The schedule is the plan, not an automatic
+  event.
+- **As of the last panel of Issue 01, four of the five people have not arrived.** The town
+  is Dale's alone. No other character may appear, be heard, or be implied to be present.
+- Default arrival spots (`SPEC.md`, and Jesse's to move before each arrival): **Skyler and
+  June at the gas station; Rodrigo and Eli (bus) on Main Street.**
+
+**The generator and fuel** (`SPEC.md`)
+- The motel generator holds **31 hours of fuel at start**. The transcript's first reading is
+  ~29 at 07:37, which is consistent with ~2 hours of running since 06:00.
+- It powers **the motel, the diner and clinic fridges, the store lights, and the gas pumps**.
+- **40 litres of diesel in jerry cans** can extend it — the cans Dale finds and pours in
+  Scene 3.
+- **1,200 litres underground at the gas station**, reachable only with pump power or the
+  manual pump from the auto shop.
+- **Perishable food spoils 12 hours after the diner fridge loses power.** The generator
+  running out is a clock the town can hear stop.
+
+**The four isolation layers** (`SPEC.md`)
+1. **South** — bridge washed out; arroyo in flood, impassable on foot or by vehicle. Even
+   after the water drops, the crossing is gone.
+2. **North** — rockslide burying the highway at the cut, still shedding rock.
+3. **Distance** — **47 miles** of desert to the nearest town south, **63** to the county
+   seat north. Cold nights, no water on either road. Walking out is a decision with real
+   consequences, not an impossibility the world fakes.
+4. **Communications** — cell tower dead, landlines cut at the bridge. A battery radio
+   receives only the county emergency broadcast loop: rarely, and **never with a rescue
+   date**.
+
+**The town** (`SPEC.md`)
+- **Cedar Wash**, present-day high desert, on **Highway 17**, population **214**.
+- **21 locations, 12 indoor.** One street of businesses, a motel, a diner, a church, a
+  school, a clinic, a sheriff's substation, a dozen houses, a water tower.
+- **Every exit is reciprocal and has a walking time.**
+- **Locked places have keys that exist somewhere discoverable in town** — access is earned
+  by exploration and reasoning, never granted by narration:
+  - Motel rooms ← master key in the office; the sheriff spare key also hangs there (the
+    owner is a volunteer deputy).
+  - Clinic ← key in the diner (the nurse's sister keeps it).
+  - Auto shop ← key at the gas station.
+  - Water tower / pump house ← key inside the sheriff's substation.
+  - Sheriff's substation ← spare key in the motel office.
+- **Breaking in is always physically possible to attempt**; the world resolves noise,
+  injury risk and damage honestly.
+
+**Resources** (`SPEC.md` — finite, counted, never conjured)
+- **Food:** ~90 shelf-stable meals (store), ~70 diner meals (perishable), a 4-meal casserole
+  at the church. At 5 people × 3 meals, shelf food alone is about 6 days; everything
+  together about 11 days if nothing spoils.
+- **Water:** 40 litres bottled, plus an 8,000-litre water tower while pressure holds.
+- **Medicine:** 3 first-aid kits, 4 antibiotic courses, 6 bottles of painkillers — all in
+  the **locked clinic**.
+- **Alcohol:** only the remaining scraps — ~2 bottle-equivalents of partial bottles and warm
+  beer on the general store's liquor shelves, picked over in the evacuation. Counted and
+  depleting; not a resupply.
+- **Tools/comfort:** flashlights, batteries, candles, blankets, cots, firewood, mechanic's
+  toolkit, jumper cables, a pickup on a lift with a dead battery, sheriff's SUV keys in the
+  substation.
+
+**Time and weather** (`SPEC.md`)
+- **Day 1 starts at 06:00**, the morning after evacuation.
+- **Time speed 1:4** — 1 observer second = 4 town seconds; 1 observer minute = 4 town
+  minutes; 1 observer hour = 4 town hours; **a town day ≈ 6 observer hours** of live scene
+  time. Time pauses between sessions; actions and sleep can still advance the clock
+  in-world.
+- **Weather is deterministic:** heavy rain and wind through Day 1, easing to cold drizzle,
+  then clearing by Day 3 into bitter nights.
+- **Scheduled world events:** arroyo peak (Day 1 midday), rain easing, an
+  emergency-broadcast update with no rescue timeline, sky clearing Day 3.
+- **Bodies** get hungry, thirsty and tired on human timescales; sleep is required and
+  consolidates memory.
+
+**The rules of danger** (`SPEC.md`, locked by Jesse)
+- **Danger is survival pressure and each other only.** **No scripted killer, monster, or
+  imposed murder plot.** Danger emerges from who the five are.
+- **The world engine is the single source of truth.** People attempt; the world resolves.
+  Nobody narrates themselves through a locked door, across the flood, or into knowing
+  something they never witnessed.
+- **Perception is first-person and local:** what is here, what it sounds and feels like,
+  what your body is telling you. **No maps, no inventories of other rooms, no other minds.**
+- **Everything taken is gone from where it was. Everything eaten is eaten.** Quantities
+  never go negative and never refill.
+- **Private memory per person.** Lies, secrets and misremembering are features.
+- **The observer layer is never visible inside.** Only pre-scheduled world events and the
+  emergency broadcast speak for the outside.
+- **Perception shows who else is present by name, never what anyone carries.** Secrets stay
+  sealed.
+- **End: open-ended**, with review gates at in-world **Day 7** and **Day 14**. No fixed
+  rescue date.
+
 ---
 
 ## What the transcripts leave ambiguous or silent — do not invent
 
-1. **What "M" stands for.** Never expanded. The sign says only BACK SOON — M.
-2. **Who slept in the two rumpled beds.** Not stated, not investigated.
-3. **What is in the guest register.** The register is described four times as "left open"
-   and is never read on the page. Do not show names in it.
-4. **What the small key in the desk drawer opens.** Listed as visible, never taken, never named.
-5. **Whether UNIT 2 is actually present or fuelled.** Dale takes the keys; the transcript
-   never confirms a vehicle.
-6. **The contents of Dale's pack.** Named as "the pack," quantified only in a stage
-   direction (13 days weed / 14 days meth). Never opened, never listed on the page.
-7. **The child's crayon drawing.** Described, never explained, never picked up.
-8. *(Resolved — not an ambiguity.)* The generator read ~46 hours at Day 1 11:02 and ~27 at
-   Day 2 06:00. Elapsed time is 18 h 58 m and the drop is 19 hours: the two agree exactly at
-   roughly one fuel-hour per hour. An earlier draft of this sheet flagged this as an
-   unexplained 19-hour gap; that was an arithmetic error on the sheet's part, not a gap in
-   the source. Draw the generator as burning steadily and nothing more.
-9. **The sleep arithmetic.** The transcript carries an explicit observer note: sleep-duration
+**Moved out of this list by `SPEC.md`** — now answered, and stated in the continuity list
+above rather than left open here:
+
+- ~~What the small key in the desk drawer opens.~~ → **It opens the ammunition box.**
+  (`SPEC.md`)
+- ~~Day 1's elapsed time vs. the 1:4 time speed.~~ → **1 observer hour = 4 town hours; a
+  town day ≈ 6 observer hours.** Day 1's 6 h 28 m of town time is ≈ 1 h 37 m of observer
+  time. (`SPEC.md`)
+- ~~What the storm was.~~ → **A major storm with a possible dam release upstream**, which
+  caused the county evacuation. (`SPEC.md`)
+- ~~What happened to the population of 214.~~ → **They were evacuated by the county ahead of
+  the storm.** (`SPEC.md`)
+
+Still genuinely open — the comic must not invent an answer:
+
+1. **What "M" stands for.** Never expanded, in the transcripts or in `SPEC.md`. The sign
+   says only BACK SOON — M.
+2. **Who slept in the two rumpled beds.** Not stated, not investigated, not in `SPEC.md`.
+3. **What is in the guest register.** Described four times as "left open" and never read on
+   the page. `SPEC.md` is silent. Do not show names in it.
+4. **Whether UNIT 2 is actually present or fuelled.** Dale takes the keys; neither the
+   transcript nor `SPEC.md` confirms a vehicle behind that door.
+5. **The contents of Dale's pack.** The transcript's stage direction at 12:28 says
+   **13 days of weed / 14 days of meth**. The approved dossier (`people/person-01.md`) and
+   the engine data (`people/dale_mercer.json`) both say **14 days of each at start** — so
+   the transcript's 13 is one day used, not a contradiction. The pack is never opened on
+   the page; the comic may show it as a closed object and nothing more.
+6. **The child's crayon drawing.** Described, never explained, never picked up. `SPEC.md`
+   is silent.
+7. **The sleep arithmetic.** The transcript carries an explicit observer note: sleep-duration
    arithmetic overshot by 6 hours; the clock was corrected to the intended Day 2 06:00 wake
    and generator and body adjusted to match, with "no lived event changed." The comic should
    simply wake him at Day 2 06:00 without comment.
-10. **Whether money was actually left on the counter.** Asserted twice; never shown being
-    counted or received. Safe to draw the gesture, not a visible sum.
-11. **What happened to the population of 214.** Never addressed. No bodies, no note.
-12. **What the storm was, exactly.** "The storm," "the arroyo," "the county" — never named.
-13. **Day 1's total elapsed time vs. the 1:4 time speed.** The transcript gives wall-clock
-    scene times only; how 1:4 maps onto them is not spelled out.
+8. **Whether money was actually left on the counter.** Asserted twice; never shown being
+   counted or received. Safe to draw the gesture, not a visible sum.
+9. **Whether the dam actually released.** `SPEC.md` says the evacuation was ordered ahead of
+   "a major storm and a **possible** dam release upstream." The word is *possible*. Nothing
+   in either source confirms the dam failed. Do not draw a dam breaking.
+10. **The make, model, gauge and calibre of the three firearms.** `SPEC.md` gives type and
+    count only — two rifles and a shotgun. No maker, no model, no cartridge. Do not invent
+    them, and do not show the cabinet's contents at all (see continuity list).
+11. **Where the 214 went, and whether anyone comes back.** `SPEC.md` establishes they were
+    evacuated; it does not say to where, or whether any of them return. No bodies, no note.
+12. **What the county emergency broadcast actually says, word for word.** `SPEC.md`
+    establishes the loop exists and carries no rescue date; the transcripts do not quote it
+    in Day 1. Do not write broadcast copy that is not in a transcript.
+
+*(One earlier item is withdrawn as an error of this sheet, not a gap in the source: the
+~46 h → ~27 h generator drop across 18 h 58 m is exactly one fuel-hour per hour. Draw the
+generator burning steadily and nothing more.)*
 
 ---
 
