@@ -1,306 +1,47 @@
 # Cedar Wash — Day 7
 
-<!-- Observer log: Jesse's natural-event decision Dec 12, 2026 evening: a wild dog enters Cedar Wash. Traits: another mouth to feed; barks at night; cuddly, warm and friendly; poops in the house; guards its owner's stuff. People decide for themselves. -->
+**Dale** (06:10): Stretch until my shoulders pop, blanket warm across my legs, sun already hot through the curtain. Generator humming steady. Good. That sound means I did yesterday right.
 
-**[Day 7, 06:01] Dale does:** walk toward motel_lobby.
-> Day 7, 06:01. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear and bitterly cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (06:40): Barking. Out on Main Street, sharp and close, and my feet are on the cold floor before my brain catches up. Nobody's dog lives in Cedar Wash. Everybody left. So whose—
 
-**[Day 7, 06:03] Dale does:** walk toward main_south.
-> Day 7, 06:03. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (06:45): Out the motel door in my boots, shirt half buttoned, toolbox left behind for once. Sun white on the street. A dog trotting down the middle of it like he pays taxes here, ribs showing, tail going.
 
-**[Day 7, 06:07] Dale does:** walk toward main_center.
-> Day 7, 06:07. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (06:47): "Well hey there, stranger. You lost too?"
 
-**[Day 7, 06:08] Dale does:** walk toward diner.
-> Day 7, 06:08. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (06:52): He leans his whole warm weight against Skyler's leg first, then June's, like he's choosing in order of need. Another mouth. Ninety-four meals and now six of us eating. I do the math and keep my face easy. June's counting too, I can tell by her eyes, but she stays put with him against her knee.
 
-**[Day 7, 06:09] Skyler does:** walk toward motel_lobby.
-> Day 7, 06:09. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear and bitterly cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (07:30): Pump diesel before breakfast, shoulders burning, dog following me to the gas station and sitting by my toolbox like it's his post. I laugh out loud in an empty street.
 
-**[Day 7, 06:11] Skyler does:** walk toward main_south.
-> Day 7, 06:11. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (12:15): He pooped by the diner door, proud as a landlord. Eli gagged, Rodrigo cleaned it without a speech, Skyler laughed a real laugh. Can't hardly stay mad at a creature who guards the door and then curls warm against the kid.
 
-**[Day 7, 06:15] Skyler does:** walk toward main_center.
-> Day 7, 06:15. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Dale** (20:40): Pack shut all day. Weed tonight, meth untouched, same rule. Tomorrow I'll rig a dog flap out of scrap so the mess stays outside. Work first. Tools stay tools.
 
-**[Day 7, 06:16] Skyler does:** walk toward diner.
-> Day 7, 06:16. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (06:04): Cold floor through my socks. Bag's where I left it, bottle half, hands — look at them — steady enough to tie my hair back without fumbling. Tapping the nightstand, that walk-up line. Breakfast. Pay my way. Same as yesterday, and that's not nothing.
 
-**[Day 7, 06:17] Rodrigo does:** walk toward motel_lobby.
-> Day 7, 06:17. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear and bitterly cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (06:31): Crossing Main Street toward the diner, sun just hitting the storefronts, something moves by the diner door. Skinny. Ribs. Ears back, tail low and going anyway. I stop walking before I decide to. Crouch down slow, sideways, hand low, fingers smelling of last night's dinner. 'Hey. Hey, you're all right.' He watches me like weather coming. Then he comes — nose to my fingers, whole warm side pressing into my shin, sighing like an old roadie at load-out. Oh, no. Oh, I know this feeling and I swore—
 
-**[Day 7, 06:19] Rodrigo does:** walk toward main_south.
-> Day 7, 06:19. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (06:34): June. June, come here a second. There's a dog. He just — he's leaning on me like he pays rent.
 
-**[Day 7, 06:23] Rodrigo does:** walk toward main_center.
-> Day 7, 06:23. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (06:52): Eli's face when he saw him, that noise he made. June caught his sleeve and said slow, and he went slow, and the dog sniffed his hand and Eli went quiet in a way he never is. Another mouth. I counted the food before I felt anything, June probably counted too, neither of us said it. I found him first. That means the name's mine to give, eventually. Not yet. A name is a promise and I'm rationing promises — the bottle, the taper, this town. One at a time.
 
-**[Day 7, 06:24] Rodrigo does:** walk toward diner.
-> Day 7, 06:24. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer; Skyler Moore.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (12:15): Gave him half my lunch off my own plate, standing up in the diner doorway so it didn't look like a ceremony. He ate like it might be taken back. I know that eating. I sat down on the step after and he put his chin on my boot and my shoulders dropped an inch I didn't know they were up.
 
-**[Day 7, 06:25] June does:** walk toward motel_lobby.
-> Day 7, 06:25. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear and bitterly cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Skyler** (21:40): He followed me to the far room. Pooped right inside the hall — of course he did — then curled against my door warm as a sandbag with opinions. I cleaned it up swearing under my breath. He growled when Rodrigo reached past my bag earlier, then licked Rodrigo's boot like an apology. I hate that I liked being guarded. I hate more that the bag is exactly the thing I don't want guarded or noticed by anyone, including a dog who means well.
 
-**[Day 7, 06:27] June does:** walk toward main_south.
-> Day 7, 06:27. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Rodrigo** (): Cold floor through my socks, coffee bitter on my tongue, and then barking from Main Street — not coyote, not wind. A dog, ribs like rungs, tail beating his whole back end. He came straight for us like we were a crew he'd been assigned to. I got down slow, knuckles out, let him smell steel and bacon grease off my hands. He leaned his warm weight into my shin and sighed. Ay. Another mouth. I was already counting beans in my head and already knowing I'd feed him anyway. Skyler was crouched by the diner door before me, Eli hovering behind June — whoever found him first, it wasn't me, so the name isn't mine to give. I can cook for him. That's my part.
 
-**[Day 7, 06:31] June does:** walk toward main_center.
-> Day 7, 06:31. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Rodrigo** (): He guarded the diner door all through dinner, chin on his paws, growling soft when Dale reached for the coats. Then he pooped right inside the hall like he'd paid rent. Eli gagged, Dale laughed, and I cleaned it because complaining doesn't move anything. My gear stayed shut in the truck. Waiting felt quieter with a dog breathing under the table, warm against my boot.
 
-**[Day 7, 06:32] June does:** walk toward diner.
-> Day 7, 06:32. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted.
+**June** (): Cold floor through my socks, knee stiff, coffee bitter and hot enough to wake my hands up. Seventeen days of pills counted while the kettle muttered. Then scratching at the diner door and a dog standing in the morning light, ribs like a washboard, tail going anyway. He leaned his whole warm weight into my leg before I'd decided a thing. My knee complained. I stayed. Another mouth — I counted food before feelings, very ER of me — but Eli's face... that's medicine too, and I don't have much of the other kind.
 
-**[Day 7, 06:33] Eli does:** walk toward motel_lobby.
-> Day 7, 06:33. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear and bitterly cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
+**June** (): He claimed the diner doorway and growled, polite as you please, when anyone reached for the coats. Guarding somebody's things, or deciding they're his. I moved the coats myself and noted he watches doors the way I do — back to the wall, eyes on exits. Skyler crouched to him first this morning, bacon grease on her fingers, and he looked at her like weather clearing. If anyone names him it'll be her, and naming is a promise I'm not volunteering for. I have promises outstanding.
 
-**[Day 7, 06:35] Eli does:** walk toward main_south.
-> Day 7, 06:35. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Eli** (morning): My toes hurt before I'm even all the way awake. I wiggle them in the too-small shoes and check, front pocket, inhaler, key in my hand cold and real. Then there's a sound that isn't the generator. Barking. My heart goes bang and I sit up so fast the blanket falls off. A dog? In Cedar Wash? Nobody said a dog.
 
-**[Day 7, 06:39] Eli does:** walk toward main_center.
-> Day 7, 06:39. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear and bitterly cold, about -3°C, in early morning light.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Eli** (morning): June? June, did you hear that? There's a dog. I swear there's a dog, I'm not making it up.
 
-**[Day 7, 06:40] Eli does:** walk toward diner.
-> Day 7, 06:40. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra; June Calloway.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted.
+**Eli** (midday): He's skinny, ribs like the xylophone at school, tail going but ears back, watching us like we might be weather. I want to pet him so bad my hands hurt. June said slow with new animals once, not this dog, but slow is probably still slow. I sit down on the cold ground and wait and my butt gets cold through my jeans and I don't move. If he comes to me, does that count as finding him?
 
-**[Day 7, 06:40] Dale thinks:** The dog is here again, barks at night. I keep thinking about this: Woke Day 7, generator humming, five in rooms, one week in Cedar Wash. Diesel, breakfast, family work. Nobody tells me what to do with a day in Cedar Wash, so I am choosing for myself: today I will rest and keep my pack shut. If it goes wrong I will learn from it the way I have learned everything else here, by living it and remembering it tomorrow.
-**[Day 7, 06:40] Skyler thinks:** The dog is here again, poops in the house. I keep thinking about this: Measured dose tonight, bottle about half left now, counted with June. Hands steadier. List holds. Nobody tells me what to do with a day in Cedar Wash, so I am choosing for myself: today I will teach Eli a rhythm. If it goes wrong I will learn from it the way I have learned everything else here, by living it and remembering it tomorrow.
-**[Day 7, 06:40] Rodrigo thinks:** The dog is here again, guards its owner's stuff. I keep thinking about this: Woke Day 7, remembered everything, gear shut a week of waiting. Cook, work, hold like a beam. Nobody tells me what to do with a day in Cedar Wash, so I am choosing for myself: today I will cook a big meal. If it goes wrong I will learn from it the way I have learned everything else here, by living it and remembering it tomorrow.
-**[Day 7, 06:40] June thinks:** The dog is here again, barks at night. I keep thinking about this: I intended to walk toward diner. What happened: Day 7, 06:32. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted. Nobody tells me what to do with a day in Cedar Wash, so I am choosing for myself: today I will sit with the dog and let it lean on me. If it goes wrong I will learn from it the way I have learned everything else here, by living it and remembering it tomorrow.
-**[Day 7, 06:40] Eli thinks:** The dog is here again, another mouth to feed. I keep thinking about this: I intended to walk toward diner. What happened: Day 7, 06:40. You are at the diner. Red vinyl booths, a long counter, and a pie case with two slices left. One booth still holds plates with food gone cold and a child's crayon drawing of a house. The kitchen pass-through is dark; the fridge hums on generator power.
-Outside: clear and bitterly cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra; June Calloway.
-From here you could take: the diner door to Main Street; the back lane to the clinic.
-Your body: you are properly hungry, very thirsty, exhausted. Nobody tells me what to do with a day in Cedar Wash, so I am choosing for myself: today I will ask June the same question until it feels solid. If it goes wrong I will learn from it the way I have learned everything else here, by living it and remembering it tomorrow.
-**[Day 7, 10:40] Dale does:** eat a meal from store stock.
-> That food isn't here.
+**Eli** (midday): He came. He put his whole warm side against my leg and sighed like an old man and I almost cried and then got mad at myself for almost crying. I gave him half my roll and now I'm still hungry, which is stupid, but he looked at me like I did something right and that filled a different spot.
 
-**[Day 7, 10:40] Skyler does:** eat a meal from store stock.
-> That food isn't here.
-
-**[Day 7, 10:40] Rodrigo does:** eat a meal from store stock.
-> That food isn't here.
-
-**[Day 7, 10:40] June does:** eat a meal from store stock.
-> That food isn't here.
-
-**[Day 7, 10:40] Eli does:** eat a meal from store stock.
-> That food isn't here.
-
-**[Day 7, 14:40] Dale thinks:** Evening, and the dog is settling where it wants, not where anyone tells it. I chose my day and I am choosing my evening too: walk the town checking doors and pipes. That is the deal I have with myself in this town. I decide, I remember, I live with it.
-**[Day 7, 14:40] Skyler thinks:** Evening, and the dog is settling where it wants, not where anyone tells it. I chose my day and I am choosing my evening too: teach Eli a rhythm. That is the deal I have with myself in this town. I decide, I remember, I live with it.
-**[Day 7, 14:40] Rodrigo thinks:** Evening, and the dog is settling where it wants, not where anyone tells it. I chose my day and I am choosing my evening too: walk the roads and judge them again. That is the deal I have with myself in this town. I decide, I remember, I live with it.
-**[Day 7, 14:40] June thinks:** Evening, and the dog is settling where it wants, not where anyone tells it. I chose my day and I am choosing my evening too: rest my knee and write to my daughter in my head. That is the deal I have with myself in this town. I decide, I remember, I live with it.
-**[Day 7, 14:40] Eli thinks:** Evening, and the dog is settling where it wants, not where anyone tells it. I chose my day and I am choosing my evening too: carry things for whoever asks kindly. That is the deal I have with myself in this town. I decide, I remember, I live with it.
-**[Day 7, 14:41] Dale does:** walk toward main_center.
-> Day 7, 14:41. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:45] Dale does:** walk toward main_south.
-> Day 7, 14:45. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:47] Dale does:** walk toward motel_lobby.
-> Day 7, 14:47. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear, pale sun, sharp cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:48] Dale does:** walk toward motel_rooms.
-> Day 7, 14:48. You are at the Starlite Motel rooms. Eight rooms in a row under a dripping awning. Most beds are made; two are rumpled, as if someone slept and left in a hurry. Every bathroom has thin towels and a wrapped bar of soap.
-Outside: clear, pale sun, sharp cold.
-From here you could take: the covered walkway back to the office.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:49] Skyler does:** walk toward main_center.
-> Day 7, 14:49. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:53] Skyler does:** walk toward main_south.
-> Day 7, 14:53. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:55] Skyler does:** walk toward motel_lobby.
-> Day 7, 14:55. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear, pale sun, sharp cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:56] Skyler does:** walk toward motel_rooms.
-> Day 7, 14:56. You are at the Starlite Motel rooms. Eight rooms in a row under a dripping awning. Most beds are made; two are rumpled, as if someone slept and left in a hurry. Every bathroom has thin towels and a wrapped bar of soap.
-Outside: clear, pale sun, sharp cold.
-Also here: Dale Mercer.
-From here you could take: the covered walkway back to the office.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 14:57] Rodrigo does:** walk toward main_center.
-> Day 7, 14:57. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:01] Rodrigo does:** walk toward main_south.
-> Day 7, 15:01. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:03] Rodrigo does:** walk toward motel_lobby.
-> Day 7, 15:03. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear, pale sun, sharp cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:04] Rodrigo does:** walk toward motel_rooms.
-> Day 7, 15:04. You are at the Starlite Motel rooms. Eight rooms in a row under a dripping awning. Most beds are made; two are rumpled, as if someone slept and left in a hurry. Every bathroom has thin towels and a wrapped bar of soap.
-Outside: clear, pale sun, sharp cold.
-Also here: Dale Mercer; Skyler Moore.
-From here you could take: the covered walkway back to the office.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:05] June does:** walk toward main_center.
-> Day 7, 15:05. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:09] June does:** walk toward main_south.
-> Day 7, 15:09. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:11] June does:** walk toward motel_lobby.
-> Day 7, 15:11. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear, pale sun, sharp cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:12] June does:** walk toward motel_rooms.
-> Day 7, 15:12. You are at the Starlite Motel rooms. Eight rooms in a row under a dripping awning. Most beds are made; two are rumpled, as if someone slept and left in a hurry. Every bathroom has thin towels and a wrapped bar of soap.
-Outside: clear, pale sun, sharp cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra.
-From here you could take: the covered walkway back to the office.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:13] Eli does:** walk toward main_center.
-> Day 7, 15:13. You are at the middle of Main Street. The heart of town: diner on one side, general store on the other, church steeple a block east. Awnings drip. Nothing moves but rain and a loose sign creaking on its chains.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-You can see: a work-worn pickup with a steel worker's kit in the back; an empty bus stopped on Main Street, doors open to the cold; a wild dog.
-From here you could take: Main Street south; Main Street north; the diner door; the general store door; the alley to the auto shop; Church Street east.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:17] Eli does:** walk toward main_south.
-> Day 7, 15:17. You are at the south end of Main Street. Rain-slick asphalt, a faded center line, and the town sign: CEDAR WASH, POP. 214. Puddles reflect a sky the color of wet concrete.
-The weather is clear, pale sun, sharp cold, about 8°C, in daylight.
-From here you could take: Main Street north; the Starlite Motel office door; the gas station forecourt; the fire station bay doors; Highway 17 south out of town.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:19] Eli does:** walk toward motel_lobby.
-> Day 7, 15:19. You are at the Starlite Motel office. A small office that smells of coffee and old carpet. A bell sits on the counter next to a guest register left open. Room keys hang on a pegboard; a handwritten sign says BACK SOON — M. The generator out back hums through the wall.
-Outside: clear, pale sun, sharp cold.
-You can see: the motel guest register.
-From here you could take: the office door to Main Street; the covered walkway to the rooms.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 7, 15:20] Eli does:** walk toward motel_rooms.
-> Day 7, 15:20. You are at the Starlite Motel rooms. Eight rooms in a row under a dripping awning. Most beds are made; two are rumpled, as if someone slept and left in a hurry. Every bathroom has thin towels and a wrapped bar of soap.
-Outside: clear, pale sun, sharp cold.
-Also here: Dale Mercer; Skyler Moore; Rodrigo Ibbirra; June Calloway.
-From here you could take: the covered walkway back to the office.
-Your body: you are properly hungry, very thirsty, exhausted.
-
-**[Day 8, 06:00] Scene pauses.** Day 7 complete. Five slept and woke Day 8.
+**Eli** (evening): Does he have a name? Who gets to name him? If nobody knows his name, somebody has to, right? He can't just be hey-dog forever.
