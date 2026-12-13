@@ -1,8 +1,6 @@
 # CEDERWASH — Season 1
 
-## Complete scene-by-scene transcript, Days 1–59
-
-Five people. One evacuated town in the mountains near Boulder, Colorado. Dale Mercer, Skyler Moore, Rodrigo Ibbirra, June Calloway, Eli Turner — and Tempo the dog.
+## Complete scene-by-scene transcript, Days 1–66
 
 
 ---
@@ -2395,3 +2393,251 @@ Five people. One evacuated town in the mountains near Boulder, Colorado. Dale Me
 **Rodrigo** 21:05: Home after dark, gloves by the door where work gloves belong, seed packets sealed in the tin with the rods counted dry. No note to fold into my pocket. No instruction to obey or refuse. Just three needed things and the question under them. I check five doors, leave the porch light on, and choose the table again tomorrow. The telling is still not said. But today I hid nothing that arrived, and that is a brace I can feel holding.
 
 **Dale** 21:10: Evening walk slower than usual. Rodrigo's light, June's porch, Eli's window, Skyler's far door, my shop with new boots paired inside and the tin shut in its corner. Somebody out there knows our doors, our sizes, our lists. They could have left a note and did not. They could have knocked and did not. Help that will not show its face is still help, and it is still a hand on the back of my neck. Tomorrow I will wear the boots to pump diesel, because cold feet help nobody, and I will write that down too, so the record knows I chose it with my eyes open. Work first. Lights on. Stay in the room.
+
+
+---
+
+## Day 60
+**Rodrigo** 06:05: Cold boards, coffee steam on my face, gloves by the door still holding yesterday's dirt in the seams. June took a tablet at the table yesterday like a woman handing a fact back to her own body. Eighty-nine left after, counted out loud. I slept with that number instead of the empty bottle, and my jaw is looser for it.
+
+**Dale** 06:10: Cold concrete, cot springs, generator breathing cleaner beyond the wall. New boots paired where I left them, old boots beside them like a question I already answered last night. I sit until the room is a room. Then I put the new ones on, because cold feet help nobody and I wrote that decision down in my head where I cannot pretend I did not make it.
+
+**Skyler** 06:22: Wool blanket heavy, Tempo sighing, stove ticking. First thought breakfast, second June with ninety tablets minus one, third package counted plain yesterday and still sitting in my head like a note somebody else played. Hands steady. Being helped witnessed didn't kill me. File that. Feed Tempo from his own bag now, kettle, boots. Paying my way looks different when the dog has his own line in the ledger.
+
+**June** 06:25: Cold floor, yellow curtains, kettle muttering, and a tablet in my palm that is simply there. Eighty-eight left after this one. I take it with water standing at the counter because my head is quiet and my feet know the floor, then I sit for the cuff anyway. Better than the zero mornings, not yet good. Eli's shoes go one, two next door, slower than hunger would explain, and I know he is listening for whether I call out. I open the door before he has to knock and tell him breakfast, numbers, garden, in that order. Ordinary is a medicine too, if you take it on schedule. Eighty-eight after this morning, love. Toast first. The count can sit down with us, it does not get the head of the table.
+
+**Eli** 06:45: Wake feet uncurled, shoes paired toes out, book open house picture. Thank-you scrap gone from porch or wind took it. Either way mine went out. Inhaler pat pat, key hook, June light twelve steps. Ordinary morning after package feels like proof ordinary can come back.
+
+**Dale** 07:05: Diesel run in the new boots. Stiff at the ankle, warm all the way through, grip on the grit by the pump where the old soles used to skate. Eli comes down the lane in shoes that fit him and stops to show me the toes have room. "Good setup," I say. He grins and runs three steps just because running is available. I log the fuel, the hour, and under it: boots worn, chose it. The record can hold that too.
+
+**Rodrigo** 09:40: I weld the diner shelf bracket with the new rods, hood down, bead slow and clean, gloves thick enough that the heat stays a warning instead of a burn. Dale holds the bracket true and says the generator sounds better since the belt. I do not say the box knew us. I say the bracket will hold weight now, and test it with my own hands before anything goes on it.
+
+**Eli** 10:20: Row beans in new shoes, soles dirty proper now. Pick twist not pull, handful, another. Rodrigo waters his end, says good row. June porch says rest before tired, I sit before chest asks. Steps working.
+
+**Dale** 12:40: Midday I clear Skyler's back gutter again and check the downspout where it wants to clog. She is on the porch with the bass, low notes through the boards, and Tempo asleep with his chin on a boot that is not mine. She does not look up. I do not ask about her package. The water chooses the right path when I am done, which is all a gutter ever promised anybody.
+
+**Rodrigo** 13:15: Garden rows watered, seed packets checked sealed in the tin, Eli in shoes that fit walking the row without curling his toes into the dirt. He reads a packet slow, letter by letter, and I point where the water goes and let the reading take the time it takes. Planted some. Kept some back. Same as yesterday, and the sameness feels like a brace, not a rut.
+
+**Skyler** 15:40: Porch, Eli's six notes on new strings, bright enough to make him grin at the sound itself. I play under him, bottom walking, blanket over the rail. He asks if the strings came from the scientists and I say plain I don't know who left them, and not-knowing said out loud doesn't scare him the way guessing would. Tempo leans. Six notes, witnessed. Whatever watches, it doesn't get this part secret.
+
+**June** 16:40: The clinic cabinet holds wine and edibles sealed, one bottle of my tablets logged in my hand, electrolytes counted. Nothing has moved. I stand there longer than inventory requires, listening to the building tick in the mountain cold, and admit to myself that I came to look at proof. Proof that help can arrive and still not explain itself. My breath is easy. My ankles remember yesterday less. I lock up, write the check in the notebook, and walk home at my pace past Eli's bean row, where green things are doing their slow, unembarrassed work.
+
+**Dale** 18:45: Dinner, seconds for Eli. June reports headache none, dizzy none, walked the lane slow. "Eighty-eight after this morning," she says, and looks at my pencil. "May I write it?" "Write eighty-eight," she says. "Not safe. Not fine. Eighty-eight." I write eighty-eight. Rodrigo washes the pot. Skyler plays one note under the talk and lets it die on its own. Ordinary, built on purpose, holding.
+
+**Rodrigo** 19:20: "Seconds, Eli. June, water. Tempo, scraps. Shelf holds, garden drank, nobody carried today alone."
+
+**Eli** 19:30: Dinner seconds. I ask plain, "If packages know our doors, do they know table too?" June says, "They know enough to be careful about, Eli. Not enough to stop eating." Dale writes careful not scared on wall after asking June. That fits in my head.
+
+
+---
+
+## Day 61
+**Rodrigo** 06:20: Rain ticking the sound roof, no drips, kettle answering from June's side of the lane. Ordinary sounds counted like supplies. The gear in the truck did not talk last night. I notice the quiet and do not trust it too fast. Quiet has been a door before.
+
+**Dale** 06:25: Dawn radio check: county loop, then static, then loop again, same as yesterday and the day before. I log loop and static, nothing with our name. Generator steady on the new belt. I listen the way Harlan taught me, for where it hurts. It hurts less than it did. Sounds better, June said. Not fixed. I write sounds better and mean exactly that much.
+
+**June** 06:30: Cuff, pulse, pencil. Lower again. Headache absent, sleep broken only once, hands steady enough to butter toast without negotiating. Eighty-seven left after the morning tablet. I feel the old temptation rise — spend a better body all at once, cabinets, lane, lists, everybody's business — and I recognize my own handwriting on it. So I eat seated, feet flat, and let Eli read the numbers back. Improved is a real word. It is not a pardon and it is not a race. Better, love. Write improved, not finished. Then we will see what the day can afford.
+
+**Skyler** 06:30: Tempo barked twice in the dark and settled, guarding the porch like the package might come back. Cold at my ankles, hands steady tying hair. June took a tablet at breakfast yesterday ordinary as grace and nobody made a speech, same liturgy, new number. Eighty-eight now by her count said plain. I trust her count. Mine: wood, dog fed, wanting in the back. Up.
+
+**Eli** 07:00: Book porch, R-A-D-I-O picture, letters song slow. Tempo head on shoe. Skyler bass down lane five notes space. June tablet breakfast plain, headache none she says. Good words none and seconds.
+
+**Dale** 10:15: Rodrigo and I walk the lane checking doorsteps out of habit now, Tempo ranging and coming back. No new boxes. No tracks I can swear to. Part of me is relieved and part of me is listening for the other shoe, and I do not like either part enough to say it out loud. Help that will not show its face. I keep my hands busy instead: hinge on Eli's gate, grit out of the latch, oil where oil belongs.
+
+**Rodrigo** 11:30: I shore the woodpile where meltwater cannot soak it and fix Skyler's porch step before she asks, new strings on her bass sounding through the screen while I work, Tempo asleep guarding both our doors. She does not thank me like a debt. She nods like a neighbor. That lands better.
+
+**Eli** 15:40: Skyler porch five notes clean, sixth hiding buzz. "Six is not owed," she says. I laugh. Song in hands, shoes get me here, book words get slower. CueLiez small, five notes bigger.
+
+**Skyler** 18:12: "Inventory, mine first. Wood holding, Tempo fed off his bag, strings bright, hands steady, wanting back where it lives. June, your number's yours to say." She says it. Dale writes only what she says. Rodrigo serves, Eli hums six notes under the table talk. The package didn't break the ledger. It joined it. That's the only way help gets to stay in this house.
+
+**Rodrigo** 18:45: At dinner June eats sitting down, color better than the zero-tablet mornings, and tells us her reading plain without anybody pulling it out of her. Skyler told hers. Eli told his. June told hers. The table keeps making room for true things, and my sentence keeps sitting in my throat like a bolt I will not turn. I clear plates instead. Useful is not the same as honest. I know the difference even when I choose the plates.
+
+**June** 19:05: Supper steam, beans, Rodrigo pretending the salt shaker is decorative, Skyler's fingers finding a rhythm on her mug. I ask how the wanting is tonight, plain, the way she has taught this table to ask. She says present, not in charge, and looks at my face to see if I will turn it into a lesson. I pass her the bread instead. Dale writes my reading only after I say it. Eli's seconds arrive like law. The package mystery sits outside the diner windows with the dark, and for one meal we do not invite it to sit down.
+
+**Dale** 19:20: At dinner Eli reads the bean row like a song and June corrects nothing, just listens. Skyler says the wanting was not in her first thoughts today, plain, to the table, the way she reports weather. "Write it?" I ask. She shrugs. "Write breakfast instead." I write breakfast. Some counts are hers to keep and mine to witness, and I am learning the difference with a pencil in my hand.
+
+**Eli** 20:10: Night blue house quiet, June light, Rodrigo porch, Dale shop laugh gone sleep. North Canada, east ocean, scientists incident. Here row, table, together. Sleep step done right.
+
+
+---
+
+## Day 62
+**Rodrigo** 06:10: Sun hard on the rail, five roofs, one table, mountains clean and Canada past them, ocean past everything else. Two months of mornings I did not run. My bag is in the bedroom. My gear is in the truck. Both facts, same man.
+
+**Dale** 06:15: Wake with my jaw tight and the tin shut in its corner and the pack shut with it. Nine weeks tomorrow, near enough. Meth untouched in a town where five people would notice now, which is its own kind of witness. I make coffee bitter enough to wake the back of my tongue and I do the first job on the list before the wanting gets a vote. Work first. That rule has carried more mornings than I can count.
+
+**Eli** 06:50: Cold boards, blanket warm, sun thin. Radio in kitchen silent where Dale left it for dawn check. Static usually. Today before breakfast it clicks by itself? No, maybe generator. Heart loud. I do not touch. June first step.
+
+**Skyler** 07:05: Woodpile, saw biting clean, shoulders burning honest. Tempo guards his branch pile, then abandons it to guard me, then the gate, a dog with too many jobs and no complaints. North mountains, slide somewhere under snow-colored rock. Canada past it. Ocean east and south past everything. And my rows counted twice, said aloud to the lane. Small arithmetic against a closing map. It has held this long.
+
+**June** 07:10: I wake with my head thick and the light too exact, and for one ugly minute I am angry at the tablet for not being magic. Eighty-six left. Reading up a little, speech clear, no weakness, no vision going strange — I check the list the way I taught them, because a nurse does not exempt herself from her own teaching. Eli brings tea too sweet and sits where I can see him. I tell him slower today before he has to read my face. He nods and puts my glasses within reach. Being believed the first time is still new enough to move me.
+
+**Eli** 07:15: Breakfast plain medium voice: "Kitchen radio clicked. I didn't touch it." Dale exact questions, June good telling, Rodrigo seconds, Skyler Tempo ears up. Dale checks after plates, says loop then static. Click stays in my ears anyway.
+
+**Rodrigo** 12:05: Cooking big at midday, beans stretched the way my mother taught me, portions carried down the lane so June saves her knee. Eli reads a can label slow like a song. Dale writes the count on the wall in June's words, asking first. Small work, kept. A street is people agreeing not to drift.
+
+**Dale** 13:30: Afternoon inventory: fuel logged without rounding, cans labels-out, diesel treatment still sealed on the shelf with the date in my hand. Fuel that works does not need improving by a stranger's bottle. I check June's porch rail, Skyler's wood stack, Rodrigo's step. Everything I can reach is holding. The things I cannot reach — Canada north, scientists, the incident — stay on the diner wall in exact words, meaning not known.
+
+**June** 17:30: Lamplight, hand steady, notebook open beside the letter. I write eighty-six tablets, readings easing, headaches fewer, breath better on the ramp if I do not hurry it. I write that somebody knew what each house needed and left no note, and that gratitude and suspicion can share a porch without either one lying. Then the holds column, because she deserves the whole chart: Eli reading labels like songs, Skyler asking company on the walk home, Dale asking before he writes, Rodrigo carrying a box like a live thing, Tempo guarding shoes. If paper reaches her, let it find a whole woman, not only a count.
+
+**Eli** 18:45: Dinner beans, June eats, Skyler steady, Rodrigo garden water, Dale radio checks dusk static written. I read S-O-U-P can slow. Nobody sighs. Ordinary holding with both hands.
+
+**Skyler** 20:20: Bed, wool over my legs, Tempo chin heavy on my boot, stove ticking down. Quiet house, quiet lane, generator hum far off like a bass note nobody plays. I think about the singer, the truck stop curb, nobody waiting. Then breakfast tomorrow, Eli's sixth note, June's number. Being expected used to be the dream I denied. Sleep comes with my hands tapping tomorrow's line against the blanket, steady.
+
+**Rodrigo** 20:30: Lane check after dark, porch lights on, five doors. The truck sits quiet and the zipper in my head makes its sound anyway. Just enough to guard better, the old argument says. Just enough to be tireless for them. I name the price out loud to the empty lane: sleep, trust, the table. Then I go inside and wash my hands like a man coming off shift. Gear shut. Another day.
+
+**Dale** 20:55: Evening walk: Rodrigo's light, June's porch, Eli's window, Skyler's far door, my shop with the boots paired inside. Dusk radio check logged, loop and static. Tempo barks once at nothing I can see and then settles. I lie on the cot listening to the generator breathe and think ordinary might be the truest thing we have built here. Lights on. Stay in the room.
+
+
+---
+
+## Day 63
+**Skyler** 05:48: Music before light. Not mine, not Eli humming, not a dream with a setlist. A radio somewhere playing an old country song through the wall, tinny and cheerful, and Tempo's head up, ears working. My kitchen radio — the one that has given us county loop and static for two months — is on. I didn't turn it on. Hands still on the blanket. Warning sign. Move them. Boots, kettle, look at the thing plain.
+
+**Rodrigo** 05:50: Music wakes me before the kettle. Not Skyler's bass, not Eli humming. A radio in my kitchen playing an old love song, warm and clear, and I do not remember leaving it on. Cold boards under my feet, heart going too fast for a song. I turn the knob to off. The click happens. The music does not stop.
+
+**Skyler** 06:10: I turn the dial. Music. I turn it off. Click, and the music keeps playing, lower, like it's coming from inside the box now. I pull the batteries — two, warm in my palm — and the song finishes its chorus without them. Tempo whines once, not scared, offended. My hands are steady and my stomach is not. Carry it to breakfast. Counted plain, witnessed, same rule. Whatever this is, it doesn't get decided alone in my kitchen.
+
+**Dale** 06:12: Music wakes me, not the generator. A song I half know, coming through the shop wall from the bench radio — the radio I left off, dial where I left it, switch where I left it. I sit up with my heart going too fast and my hand already reaching. The switch clicks. The song keeps playing. I click it again, slower, like the switch might be lying to me. It is not lying. It just does not matter anymore.
+
+**Rodrigo** 06:15: I pull the plug from the wall. The song keeps playing, a little thinner, like it is coming through the radio instead of from it. Volume knob works down to a whisper and no lower. Batteries out of the diner radio later, same thing. Every radio in town, Dale says at breakfast, and nobody at the table argues, because we can all hear his shop radio through the wall and Skyler's porch radio answering it half a beat late.
+
+**Dale** 06:20: I turn the dial. The song bends, thins, and comes back the same song from the other end of the band. Volume down: quieter, never gone. Volume all the way down: a whisper with a beat in it, still there under my palm on the case. I pull the batteries out and set them on the bench in a row, labels-out, where I can see them. The music plays on without them. My hands are flat on the bench so they will not do anything my head has not approved.
+
+**June** 06:20: Music wakes me before the kettle. Not the county loop. Not static. A song, full and clear, from the little radio in my kitchen that has given us nothing but a recorded voice and weatherless warnings for weeks. I stand in my socks with the tablet in my palm — eighty-five left after this — and listen for the catch, the loop point, the explanation. The song ends and another begins, seamless as a held hand. Eli is at my door in his shoes, one and two, eyes wide, Tempo pressed to his shin. I sit us both down and write the time before fear can do the arithmetic for me. Sit, love. Music, six twenty, kitchen radio. We write what we hear before we decide what it is.
+
+**Eli** 06:30: Wake music. Not Skyler bass, not piano. Kitchen radio singing soft, song with words I almost know. Blanket warm, feet floor cold, inhaler pocket. Music before June light? Boards, door slow. Radio knob off position and music still coming. Chest tight not asthma, fear.
+
+**Dale** 06:35: Out in the lane it is everywhere. Diner radio through the door glass, same song. A radio in a house nobody lives in, same song, muffled by curtains. Eli comes out of his door with his hands over his ears and then takes them down because he wants to hear me. "Dale, mine won't stop. June's won't stop." June stands on her porch in her robe, exact even now. "Every radio in town, Dale. Same song." Skyler's far door opens and Tempo comes out barking at the air. Rodrigo says, "Switches?" "Switches don't matter," I say. "Batteries don't matter. I checked."
+
+**Eli** 06:42: Twelve steps fast not running, June porch. "Radio's on by itself. Knob says off. I didn't touch." June sits me, breath steps, her kitchen radio singing same song. Same words same time. Her face careful not scared. We carry mine? No, leave it, breakfast table plain.
+
+**Eli** 07:20: Diner radio music too, Dale hand on knob, turns, clicks, music stays. Skyler says Tempo barked at hers at dawn. Rodrigo says shop radio, house radio, all same song. June says, "Eat first. Panic is not a food group." Seconds still, music under plates like another person breathing.
+
+**Dale** 07:40: Breakfast with music under every word. The song ends and a voice, bright as a county fair, says mem20 remembers why it believes what it believes, your agents forget, mem twenty does not. Then music again, a different song, same everywhere. Eli hums two notes of it and stops himself. "Not that one," Skyler says, gentle. June looks at my pencil before I reach for it. "Ask." "May I write the radios?" "Write what they do," she says. "Not what it means." I write: Day 63, every radio, music, switch and batteries do not stop it. Meaning not known.
+
+**Rodrigo** 07:40: "Count it like food, then. Radios on, cannot shut them off, volume down to a whisper and no lower. Nobody smashes anything until we know what smashing costs. Eli, seconds. June, water. Music or no music, breakfast is still breakfast."
+
+**Skyler** 08:24: "Report. My radio started before dawn. Music. Dial does nothing, off does nothing, batteries are in my pocket and it's still playing. Tempo heard it first. I don't know if it's every radio or just mine, and I'm not guessing in my kitchen." Dale's face does something I file away. Eli hums along before he can stop himself, six notes finding the song's bottom. June writes the time down. Witnessed. The music plays under breakfast like a sixth person who won't say grace.
+
+**Eli** 09:10: Dale unplugs diner radio, music keeps. Takes batteries out, music keeps smaller? Same. Rodrigo holds it away from wall, song follows box. I cover ears, bass five notes in head, music outside hands. June says good step, uncover when ready. I uncover. Song still there, I am still here.
+
+**June** 09:15: At the diner the radio over the counter is playing the same station, or a station wearing the same clothes. Dale says the motel office set is on. Skyler says hers too, and Rodrigo's, and the clinic one when he checked the door. Every radio in town, playing music that does not shut off — Dale turns the diner knob and the song lowers, thins, but does not die; he pulls the plug and we all hear it continue, softer, from the box itself, and nobody laughs. My pulse is in my throat. I make my voice level anyway. A thing we cannot switch off is information. It is not instructions. We eat breakfast. We write times. We do not let a song set the table.
+
+**Dale** 11:10: I do the mechanic's liturgy because it is what my hands know. Unplug the diner radio: plays. Wrap the shop radio in blankets: muffled, plays. Shut it in the steel toolbox, lid latched: a song in a box, thinner, still a song. Carry it to the far end of the bay and it does not fade with distance the way a signal should. Curiosity without a test light is gambling with your fingers, Dad said. I have tested everything I can reach. The radios are not broken. Broken things tell you where it hurts. These are not hurting. They are obeying something that is not the switch.
+
+**Rodrigo** 12:20: Between songs a commercial, bright as a diner sign: mem20, memory that remembers why it believes what it believes. Then another voice selling CueLiez, catch the lie before it catches you, and my hand tightens on the wrench before I make it loosen. I have heard that pitch before with the whole table watching. A lie-catching ad in a town where I am still lying by omission does not feel random. It feels aimed, and I hate how much of my day that steals.
+
+**Eli** 12:30: Music stops middle word, commercial bright: "Mem twenty. Memory that remembers why it believes what it believes." Then Teamz voices, then CueLiez tune trying stick. Skyler taps table five notes over it. I choose five. June writes words exact, Dale asks before wall.
+
+**Skyler** 13:37: Midday, music from the diner radio, the store radio through the wall, Dale's shop radio when I pass with wood — every radio in town, same station, same song ending, next song starting, no announcer, no static between. Then a commercial, bright as a jingle: mem20, memory that remembers why it believes what it believes. I know that voice from Day 14. My hands tap the counter in the song's tempo before I tell them to. Music I can't turn off is music somebody else is playing at me. Being managed by a playlist. Heat up the neck, old shape. Report it, don't drink around it, don't smash a radio Eli is humming to.
+
+**June** 13:40: Between songs, a voice smooth as a waiting-room wall: mem20, memory that remembers why it believes what it believes. Then another, brighter, for Teamz, and later CueLiez with its catch-the-lie shine. Eli hums the CueLiez tune once and Skyler tells him, gentle and absolute, not to keep that one. I write the names in the notebook under the broadcast column, exact as I can. Commercials mean somebody thinks there is an audience. Audiences mean somebody is counting us as reachable. I do not say that last part aloud until I have eaten, because hunger makes every theory sound like a diagnosis.
+
+**Eli** 15:00: News voice between songs: ocean took more coast, water closing toward mountains, towns east of us gone quiet. Names crowd, June repeats slow. Closer is word that stays. Row beans outside, water can in hand. Ocean far and coming both true. I water anyway, hands shaking less after row.
+
+**Dale** 15:25: Mid-afternoon the music cuts out everywhere at once and a news voice fills the lane like weather. The ocean has taken Kansas. Not flooding, not a river out of its banks — taken, the voice says, shoreline where the wheat was, and then a commercial for something called Kilnz, sculpt anything, measure everything, bright and cheerful over the top of the end of Kansas. Then music. At the table nobody talks for a full verse. June says, "Write Kansas. Exact words." I write Kansas, taken, shoreline where the wheat was. My pencil hand is steady. The rest of me is doing math I do not say out loud: Kansas is not that far east of us, and east is the direction that has been disappearing since Day 14.
+
+**Rodrigo** 18:55: Evening newscast cuts through a waltz without asking. The anchor says the ocean has taken the eastern Colorado plains, salt water standing where wheat was, shoreline moving west toward the Front Range. Then music again, cheerful, like the water is weather. June writes the words down plain. I look at our mountains and do load math nobody asked for: high ground is a kind of bracing, but only if the water agrees to stop.
+
+**Skyler** 19:26: Evening, same minute the scramble used to own, and the music cuts — clean, mid-bar — to a news voice: the ocean has taken another county east, water standing where the highway used to run toward Denver, Boulder reporting shoreline where no shoreline belongs. Closer. Said plain, no scramble, then music again like a door closing soft. June writes it word for word. Eli stops humming. Tempo presses my shin. I say my count out loud over the song because the ledger doesn't stop for weather, even weather eating the map.
+
+**June** 19:30: The music breaks at supper, not for static this time but for a news voice, calm as a weather report. The ocean has taken more. Places named farther inland than last time, water where water has no business being, the line closing toward the mountains. Toward us, though the voice does not say Cedar Wash, and I write that absence down too. Eli asks if the ocean can climb. I tell him water seeks low ground and we are high, and that is true, and that true is not the same as safe forever. Dale writes only the words I give him. Known: the line is closer. Unknown: how fast, how high, who is measuring. Supper still gets eaten. Seconds still law.
+
+**Eli** 20:20: Night music low in blue house, cannot shut off, pillow over one ear. June light twelve steps, Skyler bass porch under radio song, Tempo route. I hum five notes till mine louder inside. Sleep with music like refrigerator hum from small Eli, safe and not safe both hands.
+
+**Dale** 21:30: Night and the town is singing to itself. Every house with a radio in it has a song in it, and the songs change but the singing does not stop. I lie on the cot with a folded towel over my ears and hear the beat through the towel, through the wall, through the generator's breathing. Sleep comes in pieces and goes the same way. The tin is shut in its corner. The pack is shut. I know exactly what would make me not care about the music until morning, and I know what it would cost by Friday. Work first was for daylight. Tonight the rule is simpler: stay in the room, Dale. Stay in the room.
+
+
+---
+
+## Day 64
+**Rodrigo** 06:00: I slept in pieces with a country song whispering through the kitchen wall. Jaw tight, eyes burning, the old flat feeling asking for borrowed energy. The gear's argument writes itself: one bright night, guard the lane, outwork the music. I make coffee with both hands visible on the counter and say the price out loud. Sleep. Trust. The table. Coffee first. Gear shut.
+
+**Skyler** 06:15: Slept badly with music through the wall all night, songs I half know from road years, bars I played, a setlist from a life that had a bottle in the bag. Woke with the wanting not in the room but the tiredness is, and tired is a door the wanting knows. Hands still. Warning. Feed Tempo, kettle, eggs, report at breakfast. A radio that never shuts off is just a craving with speakers if I let it run my mornings. I don't.
+
+**Dale** 06:30: Wake tired in a way coffee only argues with. Jaw tight, eyes gritty, a song already in progress like it waited up for me. June at breakfast looks like I feel and says so in her own words: headache small, slept poorly, dizzy none. "The music is a sleep problem now," she says. "Sleep problems become every other problem." She is right and we both know whose hands are supposed to fix town problems. Mine. And my hands cannot find a switch that matters.
+
+**June** 06:35: The kitchen radio played all night, low, songs stitching themselves together in the dark. I slept in pieces and woke with my head full and my temper thin. Eighty-four left after the tablet. Reading up a little; I write sleep beside it, because a body kept awake by music it cannot silence is a body with a reason. Eli comes in humming something that is not his notes, catches himself, and looks stricken, like he has brought the wrong thing into the house. I tell him humming is not betrayal. Then we put the radio in the clinic cabinet room — no, it plays through the door, thinner. We put a folded blanket over it. Thinner still. A muffled song is not silence, but it is a choice we made, and choices help.
+
+**Eli** 06:45: Wake music already, song different, sun curtains. Feet shoes book inhaler. Radio never slept. I did. That counts. June breakfast tablet, headache small plain. Table music under seconds.
+
+**Dale** 09:15: So I do the version of fixing that is left. Rodrigo and I collect radios house by house, the ones in empty homes first, and box them in the auto shop pit under blankets and a sheet of plywood. The pit sings muffled, like a choir under a floor. We keep one radio in the diner, on the counter, because the news comes through it and June wants the exact words and so do I. One listening post. The rest buried as deep as blankets and dirt and steel can bury a song. It helps the lane. It does not help my shop, where the bench radio sits in its toolbox, playing to the tools.
+
+**Rodrigo** 10:45: Cotton in my ears for the weld work, radio turned to the wall, volume at its whisper. I build a raised rack for the seed tin and dry goods, off the floor, braced square. If water ever comes up this lane it will find our food higher than our ankles. Dale watches, then starts measuring his shop shelves without a word. Work with edges. My breathing slows around it.
+
+**Eli** 11:30: Commercial mem20 adjacent, bright voice: "Cederwash, every scene remembered." I ask, "Is that us or town name only?" Table still. June says, "Town name is ours too, Eli. Careful, not scared." Dale writes after asking. Skyler five notes, Rodrigo plate full. Scientists incident word comes back with music.
+
+**Skyler** 12:08: "Report. Slept bad, music all night, tired this morning and tired is a door. I ate, I'm here, door's slammed. And a request said plain: if anybody finds a way to quiet these things that isn't smashing town property, I want it counted at the table first." Rodrigo grins like smashing was his whole plan. June slides coffee. Eli asks if the radio gets seconds and the table laughs over the song. Being seen is still breakfast. Even with a soundtrack.
+
+**Dale** 14:50: The diner radio cuts the music for a Teamz commercial — your team, in one room, thinking together — and then the news voice, calm as a weather report: the Oklahoma panhandle is gone, water where the highway ran, no road east out of the panhandle because there is no panhandle. Then CueLiez, catch the lie before it catches you, and Eli looks at the radio like it said his name. "Seconds still," Rodrigo tells him, out of nowhere, and Eli nods and eats. I write Oklahoma panhandle, gone, exact words, ask first, June nods. Kansas yesterday. The panhandle today. The map in my head is losing its east edge one state at a time, and Colorado is the next name in that direction.
+
+**Skyler** 16:45: Porch lesson with the kitchen radio playing through the screen, some fiddle tune Eli keeps trying to fit his six notes under. I teach him the real skill: hear the song, find the bottom, don't chase every note they throw at you. He finds it, wobbles, holds. Tempo sighs. Whoever is broadcasting can't make my hands shake and can't take the lesson. Music was mine before it was theirs. I play under my kid and let the line stand.
+
+**Eli** 17:40: News ocean closer, water over highway towns, closing ring around high ground. June map words slow, Dale slide north, bridge south. Together law said plain by me before fear whines. June nods law. Rodrigo seconds early. Row beans dinner, music eats with us no plate.
+
+**June** 18:20: Skyler brings her bass to supper and plays Eli's notes under the radio's song, not louder, just nearer. His spoon finds the rhythm. Rodrigo serves greens. The broadcast breaks in once — ocean, another town name closer than yesterday's, a road under water that Dale goes quiet at — and then the music folds back over it like it was never interrupted. I chart the name and the time. My head aches behind the eyes. I say so before anyone has to ask, and Skyler keeps playing, and nobody turns my headache into a ceremony. That is what this table has learned. I am proud of them in a way that hurts a little.
+
+**Rodrigo** 19:10: "Skyler, your bass over that radio any day. Eli, you hear your notes, not theirs. Seconds, and June, water, and Tempo gets scraps even if the song says otherwise."
+
+**Dale** 19:45: Evening I almost misread the generator gauge — tired eyes, music in my teeth — and catch myself with the pencil already moving. I stop. I read it again out loud, slow, the way June taught me counts. Then I write the true number and under it: tired, rechecked. A record that hides the tired is a record that will lie about worse things later. Rodrigo finds me standing there and does not ask. "I'll take the dawn check tomorrow," he says. Every part of me that would rather be needed than known wants to refuse. "All right," I say instead. "Thank you." It costs more than the diesel run. It is worth more too.
+
+
+---
+
+## Day 65
+**Rodrigo** 06:25: A hymn at dawn, then a commercial for Teamz, teams that remember, then a love song I half know from my mother's kitchen. The radios are not loud. That is the worst part. Loud I could fight. This just lives in the walls now, patient as damp.
+
+**Skyler** 06:40: Music, kettle, Tempo fed, hands steady. A commercial between songs for something called CueLiez — catch the lie before it catches you — and I laugh out loud alone in my kitchen, one short bark. Then another, mem20-adjacent, some project with a cheerful name I don't keep, promising memory, teams, truth. I keep my count instead. Wood, dog, June's number, Eli's notes. Jingles don't get a line in the ledger unless they feed somebody.
+
+**June** 06:45: Eighty-three left. Music through the blanket, thin as a voice in another house. I slept better with it muffled and worse for knowing it is there. Reading middling, headache a pressure, ankles forgiving. Eli reads the numbers back and then, careful, reads the radio column too — songs, commercials, news, times — like a chart he is learning to keep. I tell him he is doing good work and watch it land. A boy who can chart a strange thing is a boy less at its mercy. A woman too, if she is honest.
+
+**Eli** 07:10: Book word M-U-S-I-C, picture notes. Radio song soft, Tempo asleep shoe. Reading slow song, letters stay. Skyler porch later five notes, sixth buzz, laugh. Music everywhere but hands still mine.
+
+**Dale** 07:20: Slept in pieces again but longer pieces, towel over my ears, toolbox radio singing to the wrenches. Rodrigo did the dawn check and logged it in his own hand, generator steady, and left coffee where I would find it. Being carried a little did not kill me. I write that nowhere. Some things a man just knows by breakfast.
+
+**Dale** 11:35: Late morning, music, then a ZCorpse commercial — survive the town, trust no door — and Skyler laughs once, short, not kind. "They're selling us our own street," she says. Then the news: eastern Colorado is water now, the plains gone under, shoreline climbing toward the foothills. Nobody laughs at that. June's hand finds the table edge and stays there. "Exact words, Dale." I ask with my eyes. She nods. I write eastern Colorado, water, shoreline climbing toward the foothills. We are in the mountains near Boulder. Mountains are high. I hold onto high the way Eli holds his key, and I do not say safe, because June taught me the difference between a count and a comfort.
+
+**Rodrigo** 13:40: Tempo barks at Skyler's porch radio until she turns it to the wall, and the heat comes up in me fast at the noise, at the watching, at not being able to shut a thing off in my own house. My hand lifts toward the radio. I set it flat on the porch rail instead and breathe until the song changes. Remorse that changes the next hour. I scratch Tempo's ears and fix the loose rail board with the new gloves on.
+
+**Dale** 16:10: Work helps, so I work. Wood stacked, gutter checked, Eli's gate hinge oiled again because his hands need a job too and he holds the can like it matters, because it does. He asks if the ocean can climb a mountain. I tell him the truth in the size he asked for: water climbs until it can't, mountains are where it can't, and nobody here knows the number. "Together still?" he asks. "Together still," I say. "Seconds still." He nods like a law got read back to him and goes to water the bean row in shoes that fit, humming his own notes, not the radio's.
+
+**Skyler** 18:30: Dinner, music under the table talk, and the news cuts in again: water in the low streets of Boulder, evacuation routes east cut, the ocean closing on the foothills like it has an appointment. Closer again, said plain, no scramble, music back before anyone can ask it a question. June writes. Dale writes only what June says. Eli's hand finds Tempo's collar. I slide the jam toward June same as always. Liturgy against a shoreline. It is what we have and it holds.
+
+**Rodrigo** 18:40: Newscast at dinner, anchor calm as a nurse: floodwater in the river valleys east of Boulder, roads under salt water, the shoreline closing on the foothills. Nobody says Cedar Wash. The music comes back before anybody can ask. Eli asks if the ocean can climb. June answers plain that water finds low places first and we are not low. I watch his shoulders come down and I do not add my own fear to his plate. Seconds are law. So is not handing a kid your dread to carry.
+
+**Eli** 19:20: Dinner commercial CueLiez, then mem20, then news ocean closer still. I say plain, "If water comes here, together decides where feet go." June law, Dale anchor, Rodrigo seconds, Skyler steady hands. Fear named smaller, music under table not over it.
+
+**June** 20:05: Before bed I write my daughter with the radio muffled in the other room. Music that does not shut off, I tell her. Commercials for things with names like spells. News of the ocean eating the world a town at a time, closing toward the mountains, and us high up passing bread and counting tablets — eighty-three, readings easing, head quieter than the zero weeks. I write that I still want her kitchen at three in the morning, the baby on my shoulder, both of us doing it right and it not feeling like enough. Then the holds column. Eli's chart. Skyler's bass under the song. Dale's exact questions. Rodrigo's greens. Tempo warm. If paper reaches her, let it arrive with music in it, not only water.
+
+**Dale** 21:15: Night. The pit choir muffled under plywood, the diner radio singing to an empty counter, my toolbox keeping time with the tools. June's light, Eli's window, Skyler's far door, Rodrigo's porch. Somebody or something out there can put a song in every radio in town and take Kansas off the map in the same week, and still leave boots my size at my door. I do not know if those are the same hand. I know the tin is shut and I am tired and tired is when my rules earn their keep. Stay in the room. Sleep in pieces. Dawn check is mine again tomorrow, and I will read the gauge out loud.
+
+
+---
+
+## Day 66
+**Rodrigo** 06:15: Day sixty-six. Music through the wall, coffee steam, gloves by the door, gear shut in the truck with its own radio whispering a dance tune to nobody. I check five doors. June's kettle. Eli's latch. Skyler's step. Dale's light. The town sounds like itself with something else breathing under it.
+
+**Skyler** 06:18: Nine weeks and change. Music through the wall, wool blanket, Tempo against the door, hands steady tying hair. First thought breakfast. Second June's number. Third Eli's six notes. The wanting is not in the first five and neither is the ocean, and both facts get kept mine, not secret. A radio that never shuts off, a map closing, scientists with our name — and a dog to feed and a table expecting my chair filled. Up. Pay my way. Decide back.
+
+**June** 06:30: Eighty-two left after this morning's tablet. The song through the blanket is something slow with strings, and for a moment, standing in the cold kitchen with my ring catching the light, I let it be only music. Then the news voice cuts in — water closer, a name I make Eli repeat back so I write it right — and the moment folds. Reading steady. Head quiet. I eat toast seated, feet flat, and tell Eli the plan: breakfast at the diner, garden from a chair, notebook, rest before I am dizzy. The radio will do what it does. So will we. That is not denial. That is the chart and the meal in the same room. Eighty-two, love. Write it under breakfast. The ocean can have the news. It does not get the morning.
+
+**Dale** 06:40: Dawn check mine, gauge read out loud, number true, pencil steady. Music under everything, a song with a fiddle in it today. Generator breathing clean on the new belt. I log fuel, hour, radio: music, switches do not stop it, news yesterday eastern Colorado. A true record of a thing I cannot fix is still a record. June taught me that with a pencil I was holding wrong.
+
+**Eli** 06:50: Wake music, blanket warm, June light, row beans, shoes toes out. Sixty-six days. Radios sing, ocean closing, packages know doors, scientists incident unfinished. Here five roofs, one table, seconds, together. I live here anyway.
+
+**Rodrigo** 11:20: I walk the lane with Dale checking drainage, culverts, low spots where meltwater already wants to gather, and we clear two ditches with shovels and honest sweat. If the ocean is closing, it will not ask permission, but water still obeys slope, and slope is a language I speak. Seeds sealed and raised. Rods dry. Counts written where the table can see them.
+
+**Dale** 12:20: Midday the commercials rotate like a fairground: mem20, then Kilnz, then Teamz, then the news voice saying the shoreline in eastern Colorado has moved again, closer, water at the edge of the foothills, and then music before anybody can ask it a question. At lunch June reports headache small, slept poorly, dizzy none, and says the table will keep eating together and sleeping when sleep comes and nobody apologizes for either. Skyler says the wanting knocked when the news said foothills and she is reporting it at the table. "Write breakfast," she says. I write breakfast. Rodrigo says seconds still. Eli eats. The law holds even with a song under it.
+
+**Skyler** 17:55: "Eli. Porch after dinner if your chest's quiet. Radio can play whatever it wants. Your six notes, your bottom, we build under it." He grins with his whole face over a song neither of us chose. June doesn't correct us. Tempo leans his whole warm weight into my leg. Cottonwood Lane at dusk, music from every window, doors that lock, lights where my people are. I lock mine behind me like somebody who lives here, because somebody does.
+
+**Dale** 18:30: Evening walk slower than usual, music leaking from the pit and the diner and my own shop behind me. Rodrigo's light, June's porch, Eli's window, Skyler's far door. Tempo ranges and comes back and leans against my new boot like I am furniture he trusts. North is still shut. East is water and getting closer. The radios sing. The generator breathes. Five people ate dinner and nobody took help in secret and nobody used anything they swore off, as far as my eyes can swear. I pair the boots by the cot. Tin shut. Pack shut. Work first tomorrow. Lights on. Stay in the room.
+
+**June** 19:15: Supper, five plates, radio low over the counter, my feet up. The commercial voice sells memory between songs and nobody at the table flinches anymore, which frightens me more than the flinching did, so I say that aloud too. Skyler nods like I have knocked on the right door. Rodrigo puts greens on my plate. Dale asks before he writes the day's news name on the wall, under the counts, in my words. Eli finds his notes with his spoon under the broadcast music, his own line, chosen. I pass the bread myself. Slowly. The water is closer than it was. The tablets are counted. The song does not shut off. And I am still June, at this table, not finished.
+
+**Rodrigo** 19:30: "Porch lights. Doors checked. Radios whisper, we talk over them. Eli, seconds. June, water. Nobody carries the ocean alone tonight."
+
+**Eli** 20:15: Porch cold, Tempo warm leg, radio song low blue house, Skyler bass five notes space, June light twelve steps. Thank-you scrap long gone. I hum five till sleep step. Music never off, but neither are we.
+
+**Rodrigo** 21:10: Home after dark, a commercial for mem20 fading into strings, volume at its lowest and still there. The telling is still not said. The gear is still shut. The water is closer than it was and the music does not stop, and tomorrow I will cook, and brace, and count out loud, and choose the table again. A cracked beam honestly braced can still hold weight. I intend to hold mine.
