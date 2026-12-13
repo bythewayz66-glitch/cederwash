@@ -1,7 +1,7 @@
 # CEDERWASH #01 — Beat Sheet
 
 Source: `transcripts/day1_scene1.md` … `transcripts/day1_scene4.md` (all read in full,
-353 lines). Day 2 (`day2_scene1..3.md`, 300 lines) was read as well so this sheet knows
+305 lines). Day 2 (`day2_scene1..3.md`, 348 lines) was read as well so this sheet knows
 what Day 1 is setting up; Day 2 material is flagged where it pays off, never used as
 Day 1 content.
 
@@ -292,9 +292,10 @@ alive overnight and it hands the issue directly to Day 2 Scene 1, where Skyler w
 
 Things Day 1 plants that Issue 01 may show but must not resolve:
 
-1. **The generator clock.** Day 1 ends at ~46 hours, drops to 27 overnight (the transcript
-   does not explain the 19-hour drop; see ambiguities). Day 2 opens at ~26 and falls to
-   ~16 by Day 2 Scene 3. The countdown is the series' spine.
+1. **The generator clock.** Day 1 ends at ~46 hours and reads ~27 at Day 2 06:00 — exactly
+   18.97 hours of burn across an 18.97-hour elapsed window, so the arithmetic is consistent
+   and needs no explanation. Day 2 falls to ~16 by Day 2 Scene 3. The countdown is the
+   series' spine.
 2. **The pickup on the lift.** Planted 12:03 Day 1, explicitly deferred ("a conversation I
    have with myself tomorrow"). Day 2 Dale calls it "the pickup decision" twice and still
    has not made it by Day 2 Scene 3.
@@ -385,9 +386,11 @@ Things Day 1 plants that Issue 01 may show but must not resolve:
 6. **The contents of Dale's pack.** Named as "the pack," quantified only in a stage
    direction (13 days weed / 14 days meth). Never opened, never listed on the page.
 7. **The child's crayon drawing.** Described, never explained, never picked up.
-8. **Why the generator drops from ~46 hours at Day 1 11:02 to ~27 at Day 2 06:00.** About
-   19 hours are unaccounted for across a 17.5-hour elapsed window. The transcript does not
-   explain it. Do not draw a cause.
+8. *(Resolved — not an ambiguity.)* The generator read ~46 hours at Day 1 11:02 and ~27 at
+   Day 2 06:00. Elapsed time is 18 h 58 m and the drop is 19 hours: the two agree exactly at
+   roughly one fuel-hour per hour. An earlier draft of this sheet flagged this as an
+   unexplained 19-hour gap; that was an arithmetic error on the sheet's part, not a gap in
+   the source. Draw the generator as burning steadily and nothing more.
 9. **The sleep arithmetic.** The transcript carries an explicit observer note: sleep-duration
    arithmetic overshot by 6 hours; the clock was corrected to the intended Day 2 06:00 wake
    and generator and body adjusted to match, with "no lived event changed." The comic should
