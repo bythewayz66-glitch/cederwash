@@ -320,7 +320,7 @@ Things Day 1 plants that Issue 01 may show but must not resolve:
 ## Continuity list — established in Day 1, must not be contradicted
 
 ### Characters
-- **Dale Mercer** — mid-forties, gutter installer and mechanic, drives a work truck with
+- **Dale Mercer** — **42** (`person-01.md`), gutter installer and mechanic, drives a work truck with
   ladders racked on top. Not from Cedar Wash. Arrived the previous evening. Nobody will
   miss him for weeks ("that's just scheduling," not self-pity). Borrows, does not steal;
   states that line explicitly. Has a pack he keeps shut until work is done.
