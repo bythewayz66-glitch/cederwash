@@ -22,5 +22,6 @@ private EDTV repo.
 - `transcripts/day2_scene4.md` — rest of Day 2; sleep to Day 3 dawn
 - `transcripts/day3_scene1.md` — diesel first, and June arrives
 - `transcripts/day3_scene2.md` — rest of Day 3; Skyler plays
+- `transcripts/day4_full.md` — dark dawn, and Eli; all five in town
 
 New scenes are added here as they run.
